@@ -6,7 +6,8 @@
       "!src/app/(payload)",
       "!src/payload-types.ts",
       "!tests",
-      "!!src/**/*.svg"
+      "!!src/**/*.svg",
+      
     ]
   }
 }

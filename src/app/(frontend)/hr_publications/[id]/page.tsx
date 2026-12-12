@@ -64,7 +64,7 @@ export default async function Page({
       <Headline className="truncate" level="h1">
         {item.title}
       </Headline>
-      <p className="truncate text-muted-foreground text-xl">{item.summary}</p>
+      <p className="text-muted-foreground truncate text-xl">{item.summary}</p>
       <div className="mt-4 mb-6 flex justify-between">
         {typeof item.company === "object" ? (
           <Link
@@ -77,7 +77,7 @@ export default async function Page({
         ) : (
           ""
         )}
-        <span className="hidden text-right font-semibold text-primary sm:block">
+        <span className="text-primary hidden text-right font-semibold sm:block">
           {germanDate(item.publicationDate)}
         </span>
       </div>

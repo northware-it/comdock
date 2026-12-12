@@ -59,7 +59,7 @@ export default async function Page({
         {typeof design.url === "string" && (
           <Image
             alt={`Grafik ${design.wordmarkTitle}`}
-            className="mx-auto rounded-lg bg-muted object-cover"
+            className="bg-muted mx-auto rounded-lg object-cover"
             height={Math.min(300, design.height || 0)}
             src={design.url}
             width={design.width || 0}

@@ -42,15 +42,15 @@ export function ListItem({
           )}
           <ItemContent className="truncate">
             {topline && (
-              <ItemDescription className="truncate text-nowrap group-hover/item:text-primary-foreground/85">
+              <ItemDescription className="group-hover/item:text-primary-foreground/85 truncate text-nowrap">
                 {topline}
               </ItemDescription>
             )}
-            <ItemTitle className="flow-root w-full truncate text-nowrap group-hover/item:text-primary-foreground">
+            <ItemTitle className="group-hover/item:text-primary-foreground flow-root w-full truncate text-nowrap">
               {title}
             </ItemTitle>
             {description && (
-              <ItemDescription className="truncate text-nowrap group-hover/item:text-primary-foreground/85">
+              <ItemDescription className="group-hover/item:text-primary-foreground/85 truncate text-nowrap">
                 {description}
               </ItemDescription>
             )}

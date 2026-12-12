@@ -17,7 +17,7 @@ export function DescriptionListRow({
 }
 
 export function DescriptionTerm({ className, ...props }: ComponentProps<"dt">) {
-  return <dt className={cn("font-medium text-sm", className)} {...props} />;
+  return <dt className={cn("text-sm font-medium", className)} {...props} />;
 }
 
 export function DescriptionElement({
@@ -26,7 +26,7 @@ export function DescriptionElement({
 }: ComponentProps<"dd">) {
   return (
     <dd
-      className={cn("mt-1 text-muted-foreground text-sm sm:mt-0", className)}
+      className={cn("text-muted-foreground mt-1 text-sm sm:mt-0", className)}
       {...props}
     />
   );

@@ -5,11 +5,11 @@ import type {
   SerializedListNode,
 } from "@payloadcms/richtext-lexical";
 import type { SerializedEditorState } from "@payloadcms/richtext-lexical/lexical";
-import {
-  type JSXConverters,
-  type JSXConvertersFunction,
-  RichText as RichTextConverter,
+import type {
+  JSXConverters,
+  JSXConvertersFunction,
 } from "@payloadcms/richtext-lexical/react";
+import { RichText as RichTextConverter } from "@payloadcms/richtext-lexical/react";
 import type { HTMLAttributes } from "react";
 import { Headline, Link } from "@/components/typography";
 

@@ -1,5 +1,15 @@
 # COMDOCK
 
+## 2.1.2
+
+### Patch Changes
+
+- 4cb8e38: Die GitHub Links zu ncs-northware wurden geändert und verweisen jetzt auf die entsprechenden Adressen unter northware-it. Außerdem wurden Texte die auf die NCS Unternehmen oder den NCS Verbund verwiesen angepasst.
+- cd12ac9: - Bump next from 16.4.2 to 16.4.5
+  - chore: update pnpm to v12.26.0
+  - Update Ultracite and Biome with formatting and fixes
+  - [dependabot](deps): Bump the non-major group across 1 directory with 14 updates
+
 ## 2.1.1
 
 ### Patch Changes

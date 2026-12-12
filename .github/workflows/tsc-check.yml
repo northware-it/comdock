@@ -4,9 +4,9 @@ name: TypeScript Syntax Checks
 
 on:
   push:
-    branches: ["main"]
+    branches: [ "main" ]
   pull_request:
-    types: [opened, synchronize]
+    types: [ opened, synchronize ]
 
 permissions:
   contents: read

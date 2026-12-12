@@ -73,16 +73,16 @@ export function CompanyNetwork({
                 <NetworkItem
                   description={`${item.type} ${item.upto === null ? "" : ` | ${germanDate(item.since)} bis ${germanDate(item.upto || "")}`}`}
                   href={`/companies/${
-                    typeof item.relation?.value === "object"
-                      ? (item.relation?.value?.id ?? "")
-                      : (item.relation?.value ?? "")
+                    typeof item.relation.value === "object"
+                      ? item.relation.value.id
+                      : item.relation.value
                   }`}
                   icon={<BuildingIcon />}
                   key={item.id}
                   title={
-                    typeof item.relation?.value === "object"
-                      ? (item.relation?.value?.companyName ?? "")
-                      : (item.relation?.value ?? "")
+                    typeof item.relation.value === "object"
+                      ? item.relation.value.companyName
+                      : item.relation.value
                   }
                   variant={item.upto === null ? "current" : "former"}
                 />
@@ -93,21 +93,21 @@ export function CompanyNetwork({
                 <NetworkItem
                   description={`${item.type} ${item.upto === null ? "" : ` | ${germanDate(item.since)} bis ${germanDate(item.upto || "")}`}`}
                   href={`/persons/${
-                    typeof item.relation?.value === "object"
-                      ? (item.relation?.value?.id ?? "")
-                      : (item.relation?.value ?? "")
+                    typeof item.relation.value === "object"
+                      ? item.relation.value.id
+                      : item.relation.value
                   }`}
                   icon={<UserRoundIcon />}
                   key={item.id}
                   title={
-                    typeof item.relation?.value === "object"
+                    typeof item.relation.value === "object"
                       ? [
-                          item.relation?.value?.firstName,
-                          item.relation?.value?.sirName,
+                          item.relation.value.firstName,
+                          item.relation.value.sirName,
                         ]
                           .filter(Boolean)
                           .join(" ")
-                      : (item.relation?.value.toString() ?? "")
+                      : (item.relation.value.toString() ?? "")
                   }
                   variant={item.upto === null ? "current" : "former"}
                 />
@@ -118,14 +118,14 @@ export function CompanyNetwork({
                 description={`${item.type} ${item.upto === null ? "" : ` | ${germanDate(item.since)} bis ${germanDate(item.upto || "")}`}`}
                 href={
                   typeof item.relation?.value === "object"
-                    ? (item.relation?.value?.url ?? "")
+                    ? (item.relation.value.url ?? "")
                     : (item.relation?.value.toString() ?? "")
                 }
                 icon={<HandshakeIcon />}
                 key={item.id}
                 title={
                   typeof item.relation?.value === "object"
-                    ? (item.relation?.value?.companyName ?? "")
+                    ? item.relation.value.companyName
                     : (item.relation?.value.toString() ?? "")
                 }
                 variant={item.upto === null ? "current" : "former"}

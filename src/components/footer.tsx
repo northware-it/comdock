@@ -3,7 +3,7 @@ import Link from "next/link";
 export function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="text-center font-extralight text-slate-300 text-xs dark:text-slate-500">
+    <footer className="text-center text-xs font-extralight text-slate-300 dark:text-slate-500">
       <p>
         Dies ist eine ausdrücklich nicht-amtliche Webseite zu Übungszwecken.
         Jegliche Daten sind frei erfunden.{" "}

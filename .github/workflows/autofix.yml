@@ -24,8 +24,8 @@ jobs:
       - name: Set up node
         uses: actions/setup-node@v6
         with:
-          node-version-file: 'package.json'
-          cache: 'pnpm'
+          node-version-file: "package.json"
+          cache: "pnpm"
 
       - name: Install dependencies
         run: pnpm install
@@ -39,4 +39,4 @@ jobs:
       - name: Apply fixes
         uses: autofix-ci/action@c5b2d67aa2274e7b5a18224e8171550871fc7e4a
         with:
-          commit-message: 'ci: apply fixes'
+          commit-message: "ci: apply fixes"

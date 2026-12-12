@@ -145,7 +145,7 @@ export default async function Page({
         <Headline level="h3">Firma</Headline>
         <p className="my-2">{company.companyName}</p>
         {company.prevNames ? (
-          <div className="my-2 text-muted-foreground">
+          <div className="text-muted-foreground my-2">
             {company.prevNames?.map((name) => (
               <div className="flex" key={name.id}>
                 <ArrowLeftRightIcon className="me-2 w-3" />

@@ -6,7 +6,7 @@ COMDOCK is a web application that allows you to view simulated **fake** company 
 
 The app visualizes information about companies that could be published in different Bussiness Registers, such as:
 
-- the German [Company Register](https://www.unternehmensregister.de/) 
+- the German [Company Register](https://www.unternehmensregister.de/)
 - the German [DPMAregister](https://register.dpma.de/).
 - the European Legal Entity Identifer Register (different providers, such as the [GLEIF Register](https://search.gleif.org/), the German [LEIReg](https://www.leireg.de/) or the [WM LEI-Portal](https://www.wm-leiportal.org/app/de/lei-suche))
 
@@ -17,7 +17,6 @@ The app collects and processes this data and then presents it in an easy-to-unde
 The resulting web application and its contents of this repository are in many parts very similar to the official websites and entries of the german company register. It is expressly pointed out that all contents of this website in live state and into this repository are entirely fictitious. Any similarities in company names or connections to real existing persons and companies are purely coincidental and do not correspond to reality.
 
 The containing data of the website should be inserted exclusively through an external database. If you still find data into the code of this repository that does not seem to serve the basic structure of the website, please report by an [issue](https://github.com/northware-it/comdock/issues) into this repository. Even if you find parts of the code that do not seem to be intended for the public despite our previous review (such as access data or other backdoors), please [report](https://github.com/northware-it/comdock/issues) them as an issue to the repository owner. Thank you!
-
 
 ## About this project
 

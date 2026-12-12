@@ -7,7 +7,7 @@
 - fab9ea6: Die UI Komponenten importieren die Helper-Function `cn` jetzt aus dem [`cn`](https://github.com/shadcn-ui/cn) Package von shadcn. Das Package ersetzt die lokale Utility Function mit `tailwind-merge` und `clsx` als schlankeres und schnelleres drop-in repleacement.
 
 ### Dependency updates
-  
+
 - [dependabot](deps): Bump the non-major group with 4 updates by @dependabot[bot]
 - [dependabot](deps): Bump the non-major group with 10 updates by @dependabot[bot]
 - [dependabot](deps): Bump the non-major group across 1 directory with 16 updates by @dependabot[bot]

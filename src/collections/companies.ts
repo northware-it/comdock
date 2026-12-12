@@ -114,7 +114,7 @@ export const Companies: CollectionConfig = {
         const hr = (data?.hrNumber ?? "") as string;
 
         // Extract only numeric digits from hr_number
-        const sanitized = hr.toString().replace(/\D/g, "");
+        const sanitized = hr.toString().replace(/\D/gu, "");
 
         if (sanitized && data) {
           data.id = sanitized;

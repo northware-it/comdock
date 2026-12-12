@@ -121,7 +121,7 @@ export const HRPublications: CollectionConfig = {
 
         // Shorten text to MAX characters and add ellipsis only when needed.
         const truncate = (value: string): string => {
-          const normalized = value.replace(/\s+/g, " ").trim();
+          const normalized = value.replace(/\s+/gu, " ").trim();
           if (normalized.length <= MAX) {
             return normalized;
           }
@@ -130,7 +130,7 @@ export const HRPublications: CollectionConfig = {
 
         // Normalize whitespace inside strings.
         const normalizeText = (value: string): string =>
-          value.replace(/\s+/g, " ").trim();
+          value.replace(/\s+/gu, " ").trim();
 
         // Walk a nested rich text object and collect any text nodes.
         // This skips structural metadata and only returns actual written content.
@@ -187,7 +187,7 @@ export const HRPublications: CollectionConfig = {
 
           const parts: string[] = [];
           walk(value, parts);
-          return parts.join(" ").replace(/\s+/g, " ").trim();
+          return parts.join(" ").replace(/\s+/gu, " ").trim();
         };
 
         // Read the publicationData field from the document.
